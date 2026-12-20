@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "platforms": {
-    "darwin_arm64": "sha256-ASlAzEb6MG1dFCyKz076YoVo6dTX4/n3I2ZRS4SGwEU=",
-    "linux_amd64": "sha256-ar8BeYguB6jr5IeLgxmm/LhGSqyCfA8/LRQWnEW0bDU=",
-    "linux_arm64": "sha256-Qlixa4/VCkbAqaMyuo+Wk01jwUnFbiYR1ndQ7AFcq70="
+    "darwin_arm64": "sha256-xHu2Q9i5l91vmwea1Gs9BTgwpJSQFs2TT0cWOWCy+e0=",
+    "linux_amd64": "sha256-lfdt+920mbyphfdzFWPuLi33pVWUDBM7mLMS34AX8Lo=",
+    "linux_arm64": "sha256-m0JEl82hAR3t5O+O1VGp6FiOXi9tJSZYc8EYcyGDM4I="
   }
 }
